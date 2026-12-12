@@ -1,0 +1,119 @@
+[Event "Sample Club Night"]
+[Site "Local chess club"]
+[Date "2026.11.14"]
+[Round "1"]
+[White "Avery"]
+[Black "Blake"]
+[Result "1-0"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 1-0
+
+[Event "Sample Club Night"]
+[Site "Local chess club"]
+[Date "2026.11.14"]
+[Round "1"]
+[White "Casey"]
+[Black "Devon"]
+[Result "1-0"]
+
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. e3 O-O 1-0
+
+[Event "Sample Club Night"]
+[Site "Local chess club"]
+[Date "2026.11.14"]
+[Round "1"]
+[White "Emery"]
+[Black "Finley"]
+[Result "1-0"]
+
+1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. g3 d5 5. cxd5 Nxd5 1-0
+
+[Event "Sample Club Night"]
+[Site "Local chess club"]
+[Date "2026.11.14"]
+[Round "2"]
+[White "Avery"]
+[Black "Casey"]
+[Result "1-0"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 1-0
+
+[Event "Sample Club Night"]
+[Site "Local chess club"]
+[Date "2026.11.14"]
+[Round "2"]
+[White "Blake"]
+[Black "Emery"]
+[Result "1-0"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 1-0
+
+[Event "Sample Club Night"]
+[Site "Local chess club"]
+[Date "2026.11.14"]
+[Round "2"]
+[White "Devon"]
+[Black "Finley"]
+[Result "1-0"]
+
+1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. Bd3 d5 1-0
+
+[Event "Sample Club Night"]
+[Site "Local chess club"]
+[Date "2026.11.14"]
+[Round "3"]
+[White "Avery"]
+[Black "Devon"]
+[Result "1/2-1/2"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 1/2-1/2
+
+[Event "Sample Club Night"]
+[Site "Local chess club"]
+[Date "2026.11.14"]
+[Round "3"]
+[White "Blake"]
+[Black "Finley"]
+[Result "1-0"]
+
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. e3 O-O 1-0
+
+[Event "Sample Club Night"]
+[Site "Local chess club"]
+[Date "2026.11.14"]
+[Round "3"]
+[White "Casey"]
+[Black "Emery"]
+[Result "1-0"]
+
+1. c4 c5 2. Nf3 Nf6 3. Nc3 Nc6 4. g3 g6 5. Bg2 Bg7 1-0
+
+[Event "Sample Club Night"]
+[Site "Local chess club"]
+[Date "2026.11.14"]
+[Round "4"]
+[White "Emery"]
+[Black "Avery"]
+[Result "1-0"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 1-0
+
+[Event "Sample Club Night"]
+[Site "Local chess club"]
+[Date "2026.11.14"]
+[Round "4"]
+[White "Blake"]
+[Black "Devon"]
+[Result "1/2-1/2"]
+
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. e3 O-O 1/2-1/2
+
+[Event "Sample Club Night"]
+[Site "Local chess club"]
+[Date "2026.11.14"]
+[Round "4"]
+[White "Casey"]
+[Black "Finley"]
+[Result "1/2-1/2"]
+
+1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. g3 d5 5. cxd5 Nxd5 1/2-1/2
